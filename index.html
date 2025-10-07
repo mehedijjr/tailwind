@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth snap-y dark:" id="htmlTag">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <script src="https://kit.fontawesome.com/2a3c3dc2fb.js" crossorigin="anonymous"></script>
+  <title>Tailwind Test</title>
+  <link href="/style.css" rel="stylesheet">
+   <script type="module" src="/main.js"></script>
+</head>
+<body class="bg-white dark:bg-gray-900">
+  <!--Header Section-->
+  <header>
+    <nav class="container mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-1 md:gap-3">
+        <img src="tickerAI-logo 1.png" alt="Logo" class="w-10 md:w-fit">
+        <p class="text-[8px] md:w-fit data:text-white">A Mark Cuban Company <br>
+AI-based Financial Market News Aggregator</p>
+      </div>
+      <div class="flex items-center gap-2 md:gap-7">
+        <a href="news.html">
+        <button class="bg-[#5677AC] md:text-base text-xs md:py-3 py-1 md:px-6 px-2 rounded-md text-white font-semibold hover:bg-[#5677AC] transition hover:scale-105 hover:translate-y-1" >Personalize News</button>
+        </a>
+        <div class="text-[#5677AC] bg-[#5677AC26] md:text-2xl text-lg font-bold size-9 rounded-full flex items-center justify-center hover:scale-105 transition-all cursor-pointer">
+          IK
+        </div>
+        <button id="switch">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!--Banner Section-->
+  <section class="flex flex-col items-center md:px-0 px-4 md:py-32 py-20 bg-[url('https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1')]">
+    <h1 class="md:text-7xl text-3xl font-bold italic text-white">tickerAI</h1>
+    <div class="flex bg-white md:w-[520px] w-full md:p-4 p-2 items-center rounded gap-4 md:mt-10 mt-4 hover:ring">
+      <i class="fa fa-search"></i>
+      <input type="text" name="search"
+      class="w-full outline-none" placeholder="Search any market topic...">
+    </div>
+  </section>
+
+  <!--News Section-->
+  <section class="container grid grid-cols-12 mx-auto mb-8 gap-8 md:px-0 px-4 pt-10">
+
+    <!--All News Section-->
+    <section class="md:col-span-9 col-span-12 md:ml-8">
+      <div class="flex items-center justify-between md:pb-2.5 border-b border-black md:border-b-[3px]">
+        <h3 class="md:text-2xl text-lg font-semibold text-[#333333]">ALL NEWS</h3>
+        <div class="flex items-center">
+          <p>Filter by:</p>
+          <h4 class="font-bold">Stock</h4>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </div>
+       <h2 class="md:text-2xl text-xl font-semibold md:pt-8 pt-4 pb-4">Individual Stocks</h2>
+
+       <!--Card Section-->
+       <div class="flex flex-col md:flex-row md:p-4 p-2 gap-6 border border-[#DDE2E5] mt-5 hover:scale-105 transition-all duration-300 cursor-pointer">
+        <img src="Rectangle 6.png" alt="images" class="w-full h-44 object-cover md:h-fit md:size-[150px]">
+        <div class="md:space-y-4 space-y-3">
+          <div class="flex items-center gap-2">
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Dow jones</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Nasdaq</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">S & P 500</span>
+          </div>
+          
+        
+        <div>
+          <h3 class="md:text-lg font-semibold text-[#333333] pb-1">Nzd/usd forex technical analysis - traders will be monitoring fed for future rate hike clues</h3>
+          <p class="md:text-base text-sm text-[#616161]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+        </div>
+        <div class="flex items-center gap-3 md:gap-5 md:text-base text-sm
+        ">
+          <p class="text-[#616161]">06 September 2022
+          <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">
+          Shouvik Nath</span> </p>
+          </div>
+        </div>
+       </div>
+
+
+
+
+       <div class="flex flex-col md:flex-row md:p-4 p-2 gap-6 border border-[#DDE2E5] mt-5 hover:scale-105 transition-all duration-300 cursor-pointer">
+        <img src="Rectangle 7.png" alt="images" class="w-full h-44 object-cover md:h-fit md:size-[150px]">
+        <div class="md:space-y-4 space-y-3">
+          <div class="flex items-center gap-2">
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Dow jones</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Nasdaq</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">S & P 500</span>
+          </div>
+          
+        
+        <div>
+          <h3 class="md:text-lg font-semibold text-[#333333] pb-1">Rupee inches 5 paise higher to 77.99 against us dollar in early trade</h3>
+          <p class="md:text-base text-sm text-[#616161]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+        </div>
+        <div class="flex items-center gap-3 md:gap-5 md:text-base text-sm
+        ">
+          <p class="text-[#616161]">06 September 2022
+          <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">
+          AMADO</span> </p>
+          </div>
+        </div>
+       </div>
+
+
+
+
+       <div class="flex flex-col md:flex-row md:p-4 p-2 gap-6 border border-[#DDE2E5] mt-5 hover:scale-105 transition-all duration-300 cursor-pointer">
+        <img src="Rectangle 8.png" alt="images" class="w-full h-44 object-cover md:h-fit md:size-[150px]">
+        <div class="md:space-y-4 space-y-3">
+          <div class="flex items-center gap-2">
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Dow jones</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Nasdaq</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">S & P 500</span>
+          </div>
+          
+        
+        <div>
+          <h3 class="md:text-lg font-semibold text-[#333333] pb-1">Rupee inches 5 paise higher to 77.99 against us dollar in early trade</h3>
+          <p class="md:text-base text-sm text-[#616161]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+        </div>
+        <div class="flex items-center gap-3 md:gap-5 md:text-base text-sm
+        ">
+          <p class="text-[#616161]">06 September 2022
+          <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">
+          AMADO</span> </p>
+          </div>
+        </div>
+       </div>
+
+       <h2 class="text-[#333333] md:text-2xl text-xl font-semibold md:pt-8 pt-4 pb-4">Stock Sectors</h2>
+
+       
+       <div class="flex flex-col md:flex-row md:p-4 p-2 gap-6 border border-[#DDE2E5] mt-5 hover:scale-105 transition-all duration-300 cursor-pointer">
+        <img src="Rectangle 6 (1).png" alt="images" class="w-full h-44 object-cover md:h-fit md:size-[150px]">
+        <div class="md:space-y-4 space-y-3">
+          <div class="flex items-center gap-2">
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Dow jones</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Nasdaq</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">S & P 500</span>
+          </div>
+          
+        
+        <div>
+          <h3 class="md:text-lg font-semibold text-[#333333] pb-1">Nzd/usd forex technical analysis - traders will be monitoring fed for future rate hike clues</h3>
+          <p class="md:text-base text-sm text-[#616161]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+        </div>
+        <div class="flex items-center gap-3 md:gap-5 md:text-base text-sm
+        ">
+          <p class="text-[#616161]">06 September 2022
+          <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">
+          AMADO</span> </p>
+          </div>
+        </div>
+       </div>
+
+       
+       <div class="flex flex-col md:flex-row md:p-4 p-2 gap-6 border border-[#DDE2E5] mt-5 hover:scale-105 transition-all duration-300 cursor-pointer">
+        <img src="Rectangle 7 (1).png" alt="images" class="w-full h-44 object-cover md:h-fit md:size-[150px]">
+        <div class="md:space-y-4 space-y-3">
+          <div class="flex items-center gap-2">
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Dow jones</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">Nasdaq</span>
+          <span class="bg-black text-white text-xs uppercase px-1.5 py-0.5 rounded-sm">S & P 500</span>
+          </div>
+          
+        
+        <div>
+          <h3 class="md:text-lg font-semibold text-[#333333] pb-1">Rupee inches 5 paise higher to 77.99 against us dollar in early trade</h3>
+          <p class="md:text-base text-sm text-[#616161]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+        </div>
+        <div class="flex items-center gap-3 md:gap-5 md:text-base text-sm
+        ">
+          <p class="text-[#616161]">06 September 2022
+          <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">
+          AMADO</span> </p>
+          </div>
+        </div>
+       </div>
+
+       <h2 class="text-[#333333] md:text-2xl text-xl font-semibold md:pt-8 pt-4 pb-4">Stock Market Topics</h2>
+
+      </section>
+
+
+      <!--Future Section-->
+      <section class="md:col-span-3 col-span-12 md:mr-8">
+       <div class="flex items-center justify-between md:pb2.5 pb-1 border-b border-black md:border-b-[3px]">
+        <h3 class="md:text-lg font-semibold text-[#333333] pb-1 uppercase">Featured</h3>
+       </div>
+       <h2 class="text-[#333333] md:text-2xl text-xl font-semibold md:pt-8 pt-4 pb-4">Daily Rundowns</h2>
+
+       <!--Tag Section-->
+       <div class="border border-[#F5F5F5] p-3 md:p-5 space-y-3 md:space-y-5">
+        <div>
+          <h3 class="font-medium pb-2">Earnings:</h3>
+          <div>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Csan</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Alya</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Gato</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Css</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">VZLA</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">MFH</span>
+          </div>
+
+                  <div>
+          <h3 class="font-medium pb-2">Movers:</h3>
+          <div>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Csan</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Alya</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Gato</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Css</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">VZLA</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">MFH</span>
+          </div>
+
+                  <div>
+          <h3 class="font-medium pb-2">Technicals:</h3>
+          <div>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Csan</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Alya</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Gato</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">Css</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">VZLA</span>
+            <span class="bg-[#5677Ac26] text-black text-xs md:text-sm uppercase px-1.5 py-0.5 rounded-sm hover:bg-black hover:text-white transition-all' cursor-pointer">MFH</span>
+          </div>
+        </div>
+       </div>
+
+       <!--Image Gallery-->
+       <div>
+        <img src="Rectangle 182.png" alt="" class="w-full object-cover">
+        <h2 class="font-medium text-[#121212] p-4 text-center">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </h2>
+       </div>
+      
+      
+      <div>
+        <img src="Rectangle 183.png" alt="" class="w-full object-cover">
+        <h2 class="font-medium text-[#121212] p-4 text-center">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </h2>
+       </div>
+      
+      <div>
+        <img src="Rectangle 184.png" alt="" class="w-full object-cover">
+        <h2 class="font-medium text-[#121212] p-4 text-center">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </h2>
+       </div></section>
+  </section>
+
+  <footer class="text-black text-center pb-5 w-full">
+    All right resereved to TickerA - 2024
+  </footer>
+
+
+  <script>
+    const htmlTag = document.getElementById("htmlTag")
+    document.getElementById("switch").addEventListener("click", function () { htmlTag.classList.toggle("dark");})
+  </script>
+</body>
+</html>
